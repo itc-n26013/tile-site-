@@ -1,1 +1,94 @@
-i
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOON DAYS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ★① ゲームの名前とキャッチコピーを、自分のものに変える -->
+  <header class="site-header">
+    <h1>MOON DAYS</h1>
+    <p>月で暮らそう。地球を眺めながら、のんびり宇宙生活。</p>
+  </header>
+
+  <div class="container">
+    <main>
+      <h2>こんなゲームです</h2>
+      <div class="tiles">
+        <!-- ★② タイル1枚 ＝ article 1つ。自分のゲームの「見どころ」を6つ以上 -->
+        <article class="tile">
+          <!-- ★③ 画像を自分のゲームのものに（ChatGPT で作ってOK）。images フォルダに入れる -->
+          <img src="images/b1fbb227-be1b-491b-86c8-3bb505c61571.png" alt="月面にあるドーム型の町">
+          <div class="tile-body">
+            <h3>どんなゲーム？</h3>
+            <p>地球を眺めながら、月の小さな町でのんびり生活。</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <img src="images/NyKchTZPnBm6_wRgO142RuoMoyJs8XhwUzmibRVX4ACkqy1Q4maDWg3FPlXKSzQlp-UNc-wASum57BWylFjfucdC4P6MmQkuZz0F2FqIuKPr_V-04o9Q0T5B-1WfGHzRJ-mnQSJ6HyTvtfasMGO32Uywqc1AeuqpB0akMdDg5fkN_BnHMYE32NwfHZ0v2kky.jpeg" alt="自分だけの宇宙生活">
+          <div class="tile-body">
+            <h3>主人公</h3>
+            <p>宇宙服やヘルメットを着せ替えたり、自分の部屋を模様替えしたりできして、自分だけの宇宙生活ができる。</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <img src="images/fhqEjA2Hu_sEG5N5aTI1l3TKk8Y0Y8NiQL7ZoCui8V6zQ9NyMqEwFcO3g7yMsulcFSawtbyVqdI3NoNj7j2jmjYic54aovVkXxTxPsNVDPPxCMyT07Vg5hM2a2lTXwzIsjcFw2mm-zGLfspGCj8pbxSy7Ua-28otgePaIYafxqFnXM6ZMYxnv3Ye5vQrP3hf.jpeg" alt="月でガーデニング">
+          <div class="tile-body">
+            <h3>月でガーデニング</h3>
+            <p>温室で野菜や花を育てる。珍しい宇宙植物も見つかる。</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <img src="images/AGeoM-t9tGHHSBENJbcTR1xUnOS9qjXUkeFF-PklTXqPm3E7ROuRBt0OlfvX2XxnL4hn9GwxOY8sZ1Q8VV_-45t4lkO9_tmMUtUaEXSOeCm8mwminGVkTbdT47YIldvvmtIeLDi7yyBQHtVUnPnhu6yjEgbsyROD5NFlOPbCLBT5IoFk1-TuHRY6F_d_1j8f.jpeg" alt="月を探索">
+          <div class="tile-body">
+            <h3>月を探検しよう</h3>
+            <p>月面を散歩して、鉱石や不思議な石を集める。</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <img src="images/fEE3rBpdNr4hpWZjyBrH5ZvMsIPFq9zDZzF2klRObsEhXBVxijo2IEtekIaXQFc4Wz7VCcFycG-3RJrefkSuq_Tr5zuF7VWF_7f--nM5bjpKzWgTIqIVCJ_l_bP6bnWHcQFDSJI4vw_8P0JNA6f-Xm3uVNzbjGNb1R3uI59FU38jrAJ4oMYgxZlgxmisepcB.jpeg" alt="宇宙の住人たち">
+          <div class="tile-body">
+            <h3> 宇宙の住人たち</h3>
+            <p>いろいろな惑星から来た住人とおしゃべり。仲良くなるとプレゼントがもらえる。</p>
+          </div>
+        </article>
+
+        <article class="tile">
+          <img src="images/5AJtVO2BnAOg_X5xb_owWKU0Ia4Ajv-kwkm-o-yAWVNld0F9wFm9DgymrGYS8LREAo8WurrLcNsIxaXYsmbnc64cMN8Cx5LyZg2tALKfmVBv0IHdvktx_bo77R4FbNjLfeIwySmqjHqEJSOiZwosT3km5Ad9XquS2I2-KeuDI0T6in7666Qb7R0jJHSst_ps.jpeg" alt="宇宙の景色">
+          <div class="tile-body">
+            <h3>宇宙の景色を楽しもう！</h3>
+            <p>朝・昼・夜で変わる景色。流れ星や地球の眺めを楽しめる。</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <!-- ★④ ゲームの基本情報を、自分のゲームに合わせて -->
+      <section class="box">
+        <h2>ゲームの基本情報</h2>
+        <dl>
+          <dt>ジャンル</dt><dd>宇宙での生活</dd>
+          <dt>遊べる機種</dt><dd>スマホ・PC</dd>
+          <dt>人数</dt><dd>1〜2人</dd>
+        </dl>
+      </section>
+      <!-- ★⑤ いちばん大事。普段遊んでいるゲームで気づいたことを書く -->
+      <section class="box">
+        <h2>思いついたきっかけ</h2>
+        <p>どうぶつの森とかの日常生活系のゲームが好きなので、生活系にしました。視覚的にもきれいな景色とかで楽しめたらいいなと思って、月面生活のゲームにしました。</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <small>&copy; 2026 MOON DAYS（架空のゲームです）／ 画像：ChatGPT で生成</small>
+  </footer>
+</body>
+</html>
